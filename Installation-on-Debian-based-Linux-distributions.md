@@ -4,14 +4,14 @@
 
 1. Install the required packages using `apt-get`:
     ```
-         sudo apt-get install python-dev python-pip libio-socket-ssl-perl libinline-python-perl
+    sudo apt-get install python-dev python-pip libio-socket-ssl-perl libinline-python-perl
     ```
 
 1. Install [gmusicapi](https://github.com/simon-weber/gmusicapi)
    using `pip` by running:
 
    ```
-     sudo pip install gmusicapi==11.0.0
+   sudo pip install gmusicapi==11.0.0
    ```
 
 1. Go to the plug-in settings page and set your Google username and
